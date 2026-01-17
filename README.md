@@ -183,8 +183,8 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 **Your Name**
 - Final Year Project
-- University/Institution Name
-- Contact: your.email@example.com
+- University Of Gujrat
+- Contact: sami.ullah0855@gmail.com
 
 ## Acknowledgments
 
